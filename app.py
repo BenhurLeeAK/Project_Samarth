@@ -8,8 +8,8 @@ import random
 from datetime import datetime
 
 # Configuration
-DATAGOV_API_KEY = "579b464db66ec23bdd00000190bc60b44f954a5270714ea38b2f8554"
-DEEPSEEK_API_KEY = "sk-7e65e904917a4b1e9f1ef61290bb7d7c"
+DATAGOV_API_KEY = "replace _with_DATAGOV_API_Key"
+DEEPSEEK_API_KEY = "replace _with_DEEPSEEK_API_Key"
 
 class AgricultureAI:
     def __init__(self):
